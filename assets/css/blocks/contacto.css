@@ -1,0 +1,86 @@
+.p-contacto__contenido{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+    margin-top: 40px;
+    gap: var(--spacing-lg);
+}
+    .p-contacto__formulario{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        width: auto;  
+        height: auto;
+    }
+
+    .p-contacto__formulario label{
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        font-size: 15px;
+        font-style: italic;
+    }
+    .p-contacto__formulario form{
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        text-align: center;
+
+    }
+    .p-contacto-btn{
+        align-self: flex-end;
+        background-color: var(--color-primary);
+        font-size: 13px;
+        font-weight: bold;
+        width: 120px;
+        height: 30px;
+        color: var(--color-secondary);
+        padding-left: 18px;
+        padding-right: 18px;
+        border: 0;
+    }
+    .p-contacto__info{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 0;
+        width: 30%;
+        height: auto;
+    }
+        .p-contacto__oficina-principal, .p-contacto__numero{
+            width: 100%;
+            height: auto;
+        }
+        .p-contacto__subtitulo{
+            font-weight: bold;
+            font-size: 25px;
+        }
+        .p-contacto__info p{
+            margin: 0;
+        }
+            .p-contacto__oficina-principal{
+                margin-bottom: 20px;
+            }
+
+/* HOVER */
+.p-contacto-btn:hover{
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+.p-contacto-btn.sending{
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    cursor: wait; /* optional visual feedback */
+    opacity: 0.8;
+}
+
+@media (max-width: 555px){
+    .p-contacto__contenido{
+        flex-direction: column;
+    }
+    .p-contacto__info{
+        width: auto;
+        margin-bottom: 20px;
+    }
+}

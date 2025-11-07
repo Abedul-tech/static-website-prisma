@@ -1,0 +1,181 @@
+.p-seccion .carousel {
+  width: 100%;
+  height: 100%;
+}
+
+.p-seccion .carousel-item {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.p-seccion .carousel-item img {
+  filter: brightness(40%);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* ensures it fills the area without distortion */
+  object-position: center;
+  /* centers the image */
+}
+
+
+
+.p-seccion .carousel-indicators [data-bs-target] {
+  background-color: var(--color-light);
+}
+
+/* Make carousel control icons white */
+.p-seccion .carousel-control-prev-icon,
+.p-seccion .carousel-control-next-icon {
+  background-color: rgb(20, 20, 20);
+  background-size: 70%;
+  padding: 30px;
+  border-radius: 60%;
+  filter: invert(1);
+  /* makes it look bolder */
+}
+
+/*==BOTOTNES==*/
+.p-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.p-btn i {
+  font-size: 1.3rem;
+}
+/* WHATSAPP button*/
+.btn-whatsapp {
+  background-color: #25D366; /* official WhatsApp green */
+  color: white;
+}
+.btn-whatsapp:hover {
+  background-color: #1ab357;
+}
+/* LEER MAS button*/
+.btn-info{
+  background-color: var(--color-gray);
+  color: var(--color-primary);
+}
+
+.btn-info:hover{
+  background-color: var(--color-gray3); 
+  color: var(--color-primary);
+}
+.btn-info:hover i{
+    transform: translateX(30%);
+    transition: transform 0.3s;
+}
+/*------------*/
+
+.p-seccion .carousel-caption {
+  display: flex;
+  bottom: 15%;
+  flex-direction: column;
+  justify-content: flex-end;
+  /* keep button at bottom */
+  align-items: start;
+  left: 50%;
+  transform: translateX(-50%);
+  width:var(--ancho-contenedor); 
+  text-align: start;
+  padding: 0;
+  gap: 20px;
+  height: 500px;
+  color: white;
+}
+
+.p-seccion .carousel-caption h1 {
+  color: var(--color-light);
+  width: 50%;
+  margin: 0;
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.p-seccion .carousel-caption p {
+  width: 60%;
+  margin: 0;
+  font-size: 1.2rem;
+  height: 155px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.carousel__buttons {
+  display: flex;
+  gap: 15px;
+}
+/* Large devices (laptops/desktops) */
+@media (max-width: 1199px) {
+  .p-seccion .carousel-caption h1{
+    width: 80%;
+    font-size: 50px;
+  }
+  .p-seccion .carousel-caption p{
+    width: 80%;
+    font-size: 1.3rem;
+  }
+}
+
+/* Medium devices (tablets) */
+@media (max-width: 991px) {
+  .p-seccion .carousel-caption h1{
+    font-size: 40px;
+  }
+  .p-seccion .carousel-caption p{
+    width: 80%;
+    font-size: 1.2rem;
+  }
+}
+/* Small devices (phones, landscape / small tablets) */
+@media (max-width: 767px) {
+  .p-btn {
+    font-size: 15px;
+  }
+  .p-btn i{
+    font-size: 15px;
+  }
+  .p-seccion .carousel-caption{
+    height: 400px;
+    gap: 10px;
+  }
+  .p-seccion .carousel-caption h1{
+    font-size: 35px;
+    width: 100%;
+  }
+  .p-seccion .carousel-caption p{
+    width: 100%;
+    font-size: 1.2rem;
+  }
+  .p-seccion .carousel-control-prev-icon,
+  .p-seccion .carousel-control-next-icon {
+    background-color: transparent;
+  }
+}
+@media (max-width: 575px) { 
+  .p-btn{
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+  .p-btn i{
+    font-size: 13px;
+  }
+  .p-seccion .carousel-caption{
+    height: 400px;
+
+    gap: 10px;
+  }
+  .p-seccion .carousel-caption h1{
+    font-size: 30px;
+    width: 100%;
+  }
+  .p-seccion .carousel-caption p{
+    width: 100%;
+    font-size: 15px;
+  }
+}

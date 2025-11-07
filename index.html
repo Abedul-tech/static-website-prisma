@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final</title>
+
+    <!-- ====== ESTILOS Y LIBRERÍAS ====== -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <!-- Font Awesome (íconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+    <!-- ===== BARRA DE NAVEGACIÓN PRINCIPAL ===== -->
+    <header>
+        <nav class="p-navbar">
+            <!-- Checkbox usado para abrir/cerrar el menú en versión móvil -->
+            <input type="checkbox" id="check">
+
+            <!-- LOGO de la empresa -->
+            <div class="p-navbar__logo">
+                <a href="/" class="p-navbar__logo-link">
+                    <img src="assets/icons/logo.png" alt="Prisma Logo" class="p-navbar__logo-img">
+                </a>
+                <div class="p-navbar__logo-text">
+                    <span class="p-navbar__logo-title">PRISMA</span>
+                    <p class="p-navbar__logo-subtitle">
+                        ASESOR EMPRESARIAL<br>E.I.R.L.
+                    </p>
+                </div>
+            </div>
+
+            <!-- MENÚ de navegación -->
+            <div class="p-navbar__menu">
+                <ul class="p-navbar__menu-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#equipo">Equipo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+
+                    <!-- Botón para cerrar menú (versión móvil) -->
+                    <label for="check" class="p-navbar__button p-navbar__button--close">
+                        <i class="fas fa-times"></i>
+                    </label>
+                </ul>
+            </div>
+
+            <!-- Botón para abrir menú (versión móvil) -->
+            <label for="check" class="p-navbar__button p-navbar__button--open">
+                <i class="fas fa-bars"></i>
+            </label>
+        </nav>
+    </header>
+    <!-- ===== SECCIÓN INICIO ===== -->
+    <section id="inicio" class="p-seccion">
+
+        <!-- Carrusel principal (Bootstrap) -->
+        <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel" data-bs-pause="false"
+            data-bs-wrap="true">
+
+            <!-- Indicadores (puntos del carrusel) -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+            </div>
+
+            <!-- Contenedor de las diapositivas -->
+            <!--Si se agrega nuevo slide, agregar indicador arriba-->
+            <div class="carousel-inner">
+
+                <!-- ===== SLIDE 1: OUTSOURCING ===== -->
+                <div class="carousel-item active" data-bs-interval="4000">
+                    <img src="/assets/img/outsourcing-inicio.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption">
+                        <h1>OUTSOURCING</h1>
+                        <p>Diseñamos procesos administrativos y financieros para responder a las necesidades de las
+                            empresas. Además, asignamos presencialmente a personal altamente calificado, garantizando
+                            así la calidad del servicio y optimizando la comunicación.
+                        </p>
+
+                        <!-- Botones de acción -->
+                        <div class="carousel__buttons">
+                            <a href="https://api.whatsapp.com/send?phone=51995955909&text=Hola!, quiero informacion sobre outsourcing."
+                                target="_blank" class="p-btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> Contactar
+                            </a>
+                            <a href="#servicios" class="p-btn btn-info" item-id="tab1">
+                                Leer más <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== SLIDE 2: TRIBUTACIÓN Y ASESORÍA LEGAL ===== -->
+                <div class="carousel-item" data-bs-interval="4000">
+                    <img src="/assets/img/asesoria-legal-inicio.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption">
+                        <h1>TRIBUTACIÓN Y ASESORIA LEGAL</h1>
+                        <p>Asesoramos permanentemente a nuestros clientes. Realizamos un análisis de sus operaciones con
+                            incidencia tributaria; brindando apoyo legal en todo tipo de procedimientos ante las
+                            distintas instancias administrativas y judiciales.
+                        </p>
+
+                        <!-- Botones de acción -->
+                        <div class="carousel__buttons">
+                            <a href="https://api.whatsapp.com/send?phone=51995955909&text=Hola!, quiero informacion sobre tributacion y asesoria legal."
+                                target="_blank" class="p-btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> Contactar
+                            </a>
+                            <a href="#servicios" class="p-btn btn-info" item-id="tab2">
+                                Leer más <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== SLIDE 3: CONSULTORÍA DE NEGOCIOS ===== -->
+                <div class="carousel-item" data-bs-interval="4000">
+                    <img src="/assets/img/consultoria-inicio.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption">
+                        <h1>CONSULTORIA DE NEGOCIOS</h1>
+                        <p>Alternamos estrategias y planificación, con ello transformamos negocios y mejoramos su
+                            rentabilidad, teniendo claro sus objetivos acordados y el crecimiento sostenible.
+                        </p>
+
+                        <!-- Botones de acción -->
+                        <div class="carousel__buttons">
+                            <a href="https://api.whatsapp.com/send?phone=51995955909&text=Hola!, quiero informacion sobre consultoria de negocios."
+                                target="_blank" class="p-btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> Contactar
+                            </a>
+                            <a href="#servicios" class="p-btn btn-info" item-id="tab3">
+                                Leer más <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- ===== SLIDE 3: AUDITORIA ===== -->
+                <div class="carousel-item" data-bs-interval="4000">
+                    <img src="/assets/img/auditoria.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption">
+                        <h1>AUDITORIA</h1>
+                        <p>La confianza es la condición más importante que mantenemos en nuestros clientes. Basados en
+                            ella, brindamos información financiera confiable y veraz para la toma de decisiones de
+                            negocio.
+                        </p>
+                        <!-- Botones de acción -->
+                        <div class="carousel__buttons">
+                            <a href="https://api.whatsapp.com/send?phone=51995955909&text=Hola!, quiero informacion sobre consultoria de negocios."
+                                target="_blank" class="p-btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> Contactar
+                            </a>
+                            <a href="#servicios" class="p-btn btn-info" item-id="tab4">
+                                Leer más <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botones de navegación del carrusel -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <!-- ===== SECCIÓN SERVICIOS ===== -->
+    <section id="servicios" class="p-seccion p-seccion--cellphone">
+        <div class="p-seccion__contenido">
+
+            <!-- Título animado -->
+            <h2 class="p-seccion__titulo expand contract">SERVICIOS</h2>
+
+            <!-- Contenedor principal de los servicios -->
+            <div class="p-servicio">
+
+                <!-- ===== BOTONES/TABS DE SERVICIO ===== -->
+                <div class="p-servicio-item p-servicio-item--active" data-bs-target="tab1">
+                    <!-- Ícono SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+                    </svg>
+                    <h5>Outsourcing</h5>
+                </div>
+
+                <div class="p-servicio-item" data-bs-target="tab2">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z" />
+                    </svg>
+                    <h5>Tributación y Asesoría Legal</h5>
+                </div>
+
+                <div class="p-servicio-item" data-bs-target="tab3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" />
+                    </svg>
+                    <h5>Consultoría de Negocios</h5>
+                </div>
+
+                <div class="p-servicio-item" data-bs-target="tab4">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="m15.75 15.75-2.489-2.489m0 0a3.375 3.375 0 1 0-4.773-4.773 3.375 3.375 0 0 0 4.774 4.774ZM21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                    </svg>
+                    <h5>Auditorías</h5>
+                </div>
+
+                <!-- ===== CONTENIDO DE CADA SERVICIO (TABS) ===== -->
+                <div class="p-servicio-contenido">
+
+                    <!-- TAB 1: OUTSOURCING -->
+                    <div class="p-servicio-tab p-servicio-tab--active" id="tab1">
+                        <div class="p-servicio-text">
+                            <h5 class="p-servicio-tab-subtitle"><strong>Outsourcing</strong></h5>
+                            <ul>
+                                <li><strong>Outsourcing de Contabilidad:</strong> Gestionamos el proceso contable de
+                                    acuerdo a las necesidades de su negocio, definimos el Manuel de funciones, flujo
+                                    documentario y su procesamiento para la entrega de la información oportuna a la
+                                    gerencia de mando.</li>
+                                <li><strong>Outsourcing de Tesorería:</strong> Administramos, gestionamos y controlamos
+                                    eficientemente los recursos financieros. Nuestra metodología se basa en la
+                                    centralización de los ingresos y egresos de la empresa, confidencialidad e
+                                    información versátil y oportuna.</li>
+                                <li><strong>Outsourcing de Administración de Planillas:</strong> Administramos todo el
+                                    proceso de cálculo de remuneraciones, así mismo gestionamos los contratos, las
+                                    aportaciones, impuestos, y participaciones. Además, contamos con líneas de soporte
+                                    contable, legal y laboral para garantizar un procesamiento seguro y libre de
+                                    errores.</li>
+                                <li><strong>Outsourcing Legal Corporativo:</strong> Asistimos permanentemente en los
+                                    aspectos legales de la actividad empresarial, desarrollando y proporcionando
+                                    recomendaciones claras y especificas sobre las necesidades y proyectos, incluyendo
+                                    información precisa sobre recientes disposiciones legales.</li>
+                                <li><strong>Outsourcing de Funciones Administrativas:</strong> Tercerizamos actividades
+                                    relacionadas a los procesos de soporte administrativo que se adaptan a las
+                                    necesidades del negocio. Tenemos personal calificado que cubrirán las expectativas
+                                    por cada puesto que requiera.
+                                </li>
+                                <li><strong>Outsourcing de Recursos Humanos:</strong> Brindamos asesoría en la
+                                    planificación e implementación de la estructura laboral y contrataciones de
+                                    personal.
+                                    Así mismo, brindamos atención en procesos laborales, conciliaciones, procesos
+                                    judiciales y otros.
+                                    Realizamos el análisis, descripción y perfil de puesto de trabajo, reclutamiento y
+                                    selección de personal. Mejoramos sustancialmente el clima laboral y la retención de
+                                    talentos.</li>
+                                <li><strong>Inventarios:</strong> Contamos con un equipo de profesionales con amplia
+                                    experiencia en la ejecución de inventarios físicos y control de existencias y
+                                    activos fijos, para responder de forma integral a sus requerimientos en este campo.
+                                </li>
+                            </ul>
+                        </div>
+                        <img class="p-servicio-img" src="/assets/img/outsourcing-inicio.jpg">
+
+                    </div>
+
+                    <!-- TAB 2: TRIBUTACIÓN Y ASESORÍA LEGAL -->
+                    <div class="p-servicio-tab" id="tab2">
+                        <div class="p-servicio-text">
+                            <h5 class="p-servicio-tab-subtitle"><strong>Tributación y asesoria legal</strong></h5>
+                            <ul>
+                                <li><strong>Asesoría Contable, Tributaria y Legal:</strong> Asesoramos y supervisamos la
+                                    gestión contable y marcamos objetivos claros para la entrega de información
+                                    financiera oportuna.
+                                    Analizamos, establecemos y diseñamos los controles para el adecuado cumplimiento de
+                                    las normas tributaria vigentes.
+                                    Nos encargamos de respaldar y prevenir legalmente las diversas operaciones que
+                                    involucran la gestión empresarial.</li>
+                                <li><strong>Planeamiento Tributario:</strong> Optimizamos los recursos de la empresa,
+                                    logrando obtener beneficios tributarios en las operaciones que realizan o planean
+                                    realizar.
+                                    Analizamos las distintas opciones tributarias que les permitan asumir una carga
+                                    fiscal aceptada por la ley, permitiéndoles así mejorar su situación patrimonial.
+                                </li>
+                                <li><strong>Precio de Transferencia:</strong> Elaboramos los estudios técnicos de
+                                    precios de transferencia. Así mismo, asistimos en la elaboración de la declaración
+                                    jurada informativa de las mismas. Tenemos personal calificado que documenta e
+                                    informa acerca del art. 116 del Reglamento de la Ley del Impuesto a la Renta.</li>
+                                <li><strong>Fiscalizaciones y Beneficios Tributarios:</strong> Desarrollamos una
+                                    estrategia fiscal para que el contribuyente puede afrontar un proceso de
+                                    fiscalización ante la SUNAT con los mayores beneficios, salvaguardando sus derechos
+                                    establecidos en las normas legales.
+                                    Asesoramos para el mejor uso de los beneficios tributarios que otorga el Estado,
+                                    adecuándolo a la situación de la empresa.</li>
+                                <li><strong>Fusiones y Adquisiciones:</strong> Asesoramos al cliente en los procesos de
+                                    fusiones y adquisiciones que les permita obtener ingresos futuros o la recuperación
+                                    de fondos invertidos, logrando un incremento en el valor de la operación.</li>
+                            </ul>
+                        </div>
+                        <img class="p-servicio-img" src="/assets/img/asesoria-legal-inicio.jpg">
+
+                    </div>
+
+                    <!-- TAB 3: CONSULTORÍA DE NEGOCIOS -->
+                    <div class="p-servicio-tab" id="tab3">
+                        <div class="p-servicio-text">
+                            <h5 class="p-servicio-tab-subtitle"><strong>Consultoria de negocios</strong></h5>
+                            <ul>
+                                <li><strong>Consultoría de Negocios:</strong> Diseñamos la mejor estrategia para
+                                    incrementar la rentabilidad de los negocios. Elaboramos un plan cuidadoso para
+                                    reducir sus costos y reestructuramos la gestión de su presupuesto integral. Ayudamos
+                                    a dirigir y ejecutar los proyectos.</li>
+                                <li><strong>Consultoría de Procesos:</strong> Nos encargamos de alinear los procesos a
+                                    la estrategia del negocio utilizando los diversos recursos con los que cuenta la
+                                    empresa. Enfatizamos temas de eficiencia, control y eficacia de acuerdo a las
+                                    necesidades organizacionales del negocio.</li>
+                                <li><strong>Consultoría Organizacional:</strong> Evaluamos la organización de tu negocio
+                                    y lo adaptamos a tus procesos identificamos tus problemas y establecemos la
+                                    propuesta de mejora. Desarrollamos a su vez, una estrategia en la gestión del
+                                    capital humano, factor importante para el crecimiento de tu negocio.</li>
+                                <li><strong>Consultoría Financiera y Valorizaciones:</strong> Brindamos asesoría en los
+                                    diferentes procesos de ventas y adquisiciones, fusiones, decisiones financieras y
+                                    valorizaciones patrimoniales. Nuestra consultoría se basa en el análisis, y
+                                    planeación, con ello le damos valor a las oportunidades de negocio.</li>
+                            </ul>
+                        </div>
+                        <img class="p-servicio-img" src="/assets/img/consultoria-inicio.jpg">
+
+                    </div>
+
+                    <!-- TAB 4: AUDITORÍAS -->
+                    <div class="p-servicio-tab" id="tab4">
+
+                        <div class="p-servicio-text">
+                            <h5 class="p-servicio-tab-subtitle"><strong>Auditorías</strong></h5>
+                            <ul>
+                                <li><strong>Auditoría de Precios:</strong> Evaluamos la situación jurídica de la empresa
+                                    y revisamos sus estados financieros, asegurándonos que los valores de los activos
+                                    son correctos y realizables; y que todos los pasivos más las contingencias estén
+                                    adecuadamente expuestas, por lo que facilitamos la decisión en un proceso de compra
+                                    venta.</li>
+                                <li><strong>Auditorías Financieras y Operativas:</strong> Obtenemos informes fehacientes
+                                    de los Estados Financieros que sirven para la toma de decisiones de los accionistas.
+                                    Brindamos información analizada para las entidades financieras.
+                                    Revisamos los diferentes procesos operativos marcados por la gerencia general,
+                                    evaluamos los lineamientos de control existentes y sugerimos la implementación de
+                                    cambios inmediatos para mejorar la gestión.</li>
+                                <li><strong>Diagnóstico e Implementación de las NIIF:</strong> Efectuamos un diagnóstico
+                                    a la compañía, de acuerdo con las Normas Internacionales de Información Financiera
+                                    (NIIF).
+                                    Revisamos las operaciones de las empresas determinando las NIIF que le son
+                                    aplicables.
+                                    Medimos el impacto que tendría la entidad al adoptar la norma y recomendar las
+                                    nuevas políticas contables.</li>
+                            </ul>
+                        </div>
+                        <img class="p-servicio-img" src="/assets/img/auditoria.jpg">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECCIÓN NOSOTROS ===== -->
+    <section id="nosotros" class="p-seccion">
+        <div class="p-seccion__contenido">
+            <!-- Bloque principal con texto e imagen -->
+            <div class="p-nosotros">
+                <!-- Texto de presentación de la empresa -->
+                <div class="p-nosotros__parte-superior">
+                    <div class="p-nosotros__texto">
+                        <!-- Título animado de la sección -->
+                        <h2 class="p-seccion__titulo p-seccion__titulo--left expand contract">NOSOTROS</h2>
+
+                        <!-- Descripción de la empresa -->
+                        <p class="p-nosotros__descripcion">
+                            Somos PRISMA ASESOR EMPRESARIAL E.I.R.L., una firma de contadores y
+                            auditores con amplia experiencia en asesoría integral empresarial.
+                            Nuestro equipo de profesionales altamente capacitados se compromete
+                            a brindar soluciones personalizadas en las áreas contable, tributaria,
+                            legal y de consultoría, garantizando siempre confidencialidad, excelencia
+                            y un trato basado en la integridad y el profesionalismo. Trabajamos para
+                            ser su aliado estratégico, contribuyendo al crecimiento y competitividad
+                            de su negocio en el mercado.
+                        </p>
+                    </div>
+                    <!-- Imagen representativa de la sección -->
+                    <div class="p-nosotros__img-container">
+                        <img class="p-nosotros__img" src="/assets/img/nosotros.jpg">
+                    </div>
+                </div>
+
+                <!-- Bloque de logros o datos destacados -->
+                <div class="p-nosotros__logros">
+                    <!-- Ítem 1: Año de establecimiento -->
+                    <div class="p-nosotros__logros-item fade-in">
+                        <h1>2015</h1>
+                        <h3>Año de establecimiento</h3>
+                    </div>
+                    <!-- Separador visual -->
+                    <div class="p-nosotros__logros-separador"></div>
+                    <!-- Ítem 2: Número de empresas asesoradas -->
+                    <div class="p-nosotros__logros-item fade-in">
+                        <h1>+150</h1>
+                        <h3>Empresas Asesoradas</h3>
+                    </div>
+                    <!-- Separador visual-->
+                    <div class="p-nosotros__logros-separador"></div>
+                    <!-- Ítem 3: Procesos legales ejecutados -->
+                    <div class="p-nosotros__logros-item fade-in">
+                        <h1>250</h1>
+                        <h3>Procesos Legales ejecutados</h3>
+                    </div>
+                    <!-- Separador visual -->
+                    <div class="p-nosotros__logros-separador"></div>
+                    <!-- Ítem 4: Años de experiencia -->
+                    <div class="p-nosotros__logros-item fade-in">
+                        <h1>+10</h1>
+                        <h3>Años de experiencia</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== SECCIÓN EQUIPO ===== -->
+    <section id="equipo" class="p-seccion">
+        <div class="p-seccion__contenido">
+
+            <!-- Título principal de la sección -->
+            <h2 class="p-seccion__titulo expand contract">NUESTRO EQUIPO</h2>
+
+            <!-- Subtítulo descriptivo -->
+            <p class="p-equipo-sub">
+                Profesionales comprometidos con la excelencia, enfocados en convertir desafíos
+                empresariales en soluciones claras, efectivas y sostenibles
+            </p>
+
+            <!-- Contenedor general del equipo -->
+            <div class="p-equipo">
+
+                <!-- Miembro 1 del equipo -->
+                <div class="p-equipo__miembro p-popup__open" data-content="1">
+                    <img class="p-equipo__foto" src="/assets/img/henry-photo.png">
+                    <div class="p-circulo"></div>
+                    <div class="p-right-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    <div class="p-equipo__texto">
+                        <h5>HENRY IVAN DIAZ HUANCOLLO</h5>
+                        <p>Contador Público Colegiado</p>
+                    </div>
+                </div>
+
+                <!-- Miembro 2 del equipo -->
+                <div class="p-equipo__miembro p-popup__open" data-content="2">
+                    <img class="p-equipo__foto" src="/assets/img/angel-photo.png">
+                    <div class="p-circulo"></div>
+                    <div class="p-right-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    <div class="p-equipo__texto">
+                        <h5>ÁNGEL REYNOSO NAVARRO</h5>
+                        <p>Abogado</p>
+                    </div>
+                </div>
+
+                <!-- Miembro 3 del equipo -->
+                <div class="p-equipo__miembro p-popup__open" data-content="3">
+                    <img class="p-equipo__foto" src="/assets/img/cesar-photo.png">
+                    <div class="p-circulo"></div>
+                    <div class="p-right-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    <div class="p-equipo__texto">
+                        <h5>CESAR AUGUSTO VASQUEZ DELGADO</h5>
+                        <p>Contador Público Colegiado</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ===== SECCIÓN CONTACTO ===== -->
+    <section id="contacto" class="p-seccion">
+        <div class="p-seccion__contenido ">
+
+            <!-- Título principal de la sección -->
+            <h2 class="p-seccion__titulo expand contract">CONTACTO</h2>
+
+            <!-- Mapa de ubicación (Google Maps incrustado) -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.9090807167586!2d-77.004318!3d-12.118373100000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c7e4c4ff593b%3A0x94442f850e81a959!2sDpto.%20301%2C%20Adam%20Smith%20110%2C%20Surquillo%2015038!5e0!3m2!1ses!2spe!4v1761178477650!5m2!1ses!2spe"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <!-- Contenedor principal con el formulario y la información de contacto -->
+            <div class="p-contacto__contenido">
+
+                <!-- Formulario de contacto -->
+                <div class="p-contacto__formulario">
+                    <h2 class="p-contacto__subtitulo">Consultas</h2>
+                    <p>Una gran visión sin grandes personas es irrelevante.<br>Trabajemos juntos.</p>
+                    <form action="" id="contactoForm">
+                        <label>
+                            Nombre Completo *
+                            <input type="text" name="nombreCompleto" required>
+                        </label>
+                        <label>
+                            Email *
+                            <input type="email" name="email" required>
+                        </label>
+                        <label>
+                            Mensaje *
+                            <textarea name="mensaje" cols="30" rows="4" required></textarea>
+                        </label>
+                        <button type="submit" class="p-contacto-btn">Enviar</button>
+                    </form>
+                    <p id="statusMessage"></p>
+                </div>
+
+                <!-- Información de contacto y oficina -->
+                <div class="p-contacto__info">
+
+                    <!-- Dirección y datos de la oficina principal -->
+                    <div class="p-contacto__oficina-principal">
+                        <h2 class="p-contacto__subtitulo">Oficina Principal</h2>
+                        <p>Calle Adam Smith N° 110, Dpto. 301</p>
+                        <p>Urb. La Calera de la Merced – Surquillo</p>
+                        <br>
+                        <p>Lunes a Viernes, 9:00 AM - 6:00 PM</p>
+                        <p>(+51) 949 523 254 / (+51) 995 955 909</p>
+                        <p>pae.soluciones@gmail.com</p>
+                    </div>
+
+                    <!-- Número de contacto destacado -->
+                    <div class="p-contacto__numero">
+                        <h2 class="p-contacto__subtitulo">Contáctenos al: <br>949 523 254</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer" class="p-seccion p-seccion--footer">
+        <div class="p-seccion__contenido">
+            <p class="p-footer">
+                Desarrollado por
+                <a href="https://grupojoralba.com" target="_blank" rel="noopener noreferrer">
+                    grupojoralba.com
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- POPUP -->
+    <div id="popup" class="p-popup">
+
+        <!-- Bcakground -->
+        <div class="p-popup__content">
+
+            <!-- Botón para cerrar el popup -->
+            <span id="closePopup" class="p-popup__close" role="button" aria-label="Cerrar ventana emergente">
+                <i class="fa-solid fa-xmark"></i>
+            </span>
+
+            <!-- ===== MIEMBRO 1 ===== -->
+            <div class="p-popup__miembro" data-id="1">
+                <!-- Imagen del miembro -->
+                <img src="/assets/img/henry-photo.png" alt="Foto de Henry Ivan Diaz Huancollo">
+
+                <!-- Información detallada del miembro -->
+                <div class="p-popup__informacion">
+                    <h3>Henry Ivan Diaz Huancollo</h3>
+                    <p><strong>Contador</strong></p>
+                    <ul>
+                        <li>Contador de la Univ. Inca Garcilaso de la Vega</li>
+                        <li>Auditor Independiente</li>
+                        <li>Perito Contable</li>
+                        <li>Maestro en Finanzas y Mercados Financieros de la Univ. Inca Garcilaso de la Vega</li>
+                        <li>Maestría en Gestión Pública de la Univ. San Martín de Porres</li>
+                        <li>Máster en Gerencia Pública de la escuela EUCIM Business School — Madrid, España</li>
+                        <li>Certificación PM4R Professional — Banco Interamericano de Desarrollo (Gestión de Proyectos
+                            de Inversión)</li>
+                        <li>Especialización en Normas Internacionales de Información Financiera</li>
+                        <li>Con más de 20 años de experiencia en la gestión financiera y contable de empresas de
+                            diversos sectores; gestor público y consultor en la administración pública, siendo en los
+                            últimos años funcionario en entidades del Estado</li>
+                        <li>Docente Universitario</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ===== MIEMBRO 2 ===== -->
+            <div class="p-popup__miembro" data-id="2">
+                <!-- Imagen del miembro -->
+                <img src="/assets/img/angel-photo.png" alt="Foto de Angel Reynoso Navarro">
+
+                <!-- Información detallada del miembro -->
+                <div class="p-popup__informacion">
+                    <h3>Angel Reynoso Navarro</h3>
+                    <p><strong>Abogado</strong></p>
+                    <ul>
+                        <li>Abogado de la Univ. Nacional Mayor de San Marcos</li>
+                        <li>Maestría en Gerencia Social y Recursos Humanos</li>
+                        <li>Maestría en Derecho Procesal</li>
+                        <li>Maestría en Gestión Pública</li>
+                        <li>Especialista en Gestión Pública y Derecho Administrativo, Contrataciones Públicas y Proceso
+                            Penal</li>
+                        <li>Miembro del Cuerpo de Gerentes Públicos</li>
+                        <li>Con más de 20 años de experiencia profesional</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ===== MIEMBRO 3 ===== -->
+            <div class="p-popup__miembro" data-id="3">
+                <!-- Imagen del miembro -->
+                <img src="/assets/img/cesar-photo.png" alt="Foto de Cesar Augusto Vasquez Delgado">
+
+                <!-- Información detallada del miembro -->
+                <div class="p-popup__informacion">
+                    <h3>Cesar Augusto Vasquez Delgado</h3>
+                    <p><strong>Contador</strong></p>
+                    <ul>
+                        <li>Contador de la Univ. San Martín de Porres</li>
+                        <li>Auditor Independiente</li>
+                        <li>Maestría en Auditoría Gubernamental de la Univ. Nacional del Callao</li>
+                        <li>Auditor Financiero, Gubernamental, con especialidad en NIC – SP</li>
+                        <li>Con más de 30 años de experiencia en la gestión financiera y contable de empresas de
+                            diversos sectores privados, gestor público y/o consultor en la administración pública</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="/assets/js/script.js"></script>
+    <script src="/assets/js/api-connection.js"></script>
+</body>
+
+</html>

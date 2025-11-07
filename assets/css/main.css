@@ -1,0 +1,12 @@
+@import url('utils/variables.css');
+@import url('utils/layout.css');
+
+@import url('blocks/general.css');
+
+@import url('blocks/navbar.css');
+@import url('blocks/inicio.css');
+@import url('blocks/servicio.css');
+@import url('blocks/nosotros.css');
+@import url('blocks/equipo.css');
+@import url('blocks/contacto.css');
+@import url('blocks/footer.css');

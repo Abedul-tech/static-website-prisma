@@ -1,0 +1,45 @@
+@font-face{
+    font-family: 'p-roboto-light';
+    src: url('/assets/fonts/Roboto-Light.ttf') format('truetype'); 
+    font-weight: normal;
+    font-style: normal;
+}
+:root{
+    /* Colores */
+    --color-primary: #1E2D3B;
+    --color-secondary: #EDCD1F;
+    --color-light: #FFFFFF;
+    --color-gray: #F4F4F4;
+    --color-gray2: #EBEBEB;
+    --color-gray3: #c4c4c4;
+    --color-gray4: #727272;
+    --color1: #3d5975;
+    --color2: #3B3A3A;
+
+    /* Tipografia*/
+    /*https://modern-fluid-typography.vercel.app*/
+    --font-main: 'p-roboto-light', sans-serif;
+    --font-size-base: clamp(0.875rem, 0.6vw + 0.5rem, 0.96rem);
+    --font-size-mediun: clamp(0.9rem, 0.6vw + 0.5rem, 1.1875rem);
+    --font-size-subtitle: clamp(0.875rem, 1vw + 0.5rem, 1.21875rem);
+    --font-size-subtitle2: clamp(1rem, 1vw + 0.58rem, 1.4rem);
+    --font-size-heading: clamp(1.8rem, calc(6vw + 1rem), 4rem);
+    --font-size-subheading: clamp(15px, 2vw, 20px);
+
+    /* Espaciados */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 32px;
+    --spacing-xl: 64px;
+
+    /* Bordes y radios*/
+    --radius: 5px;
+    --shadow-light: 0 3px 9px rgba(0, 0, 0, 0.2);
+
+    --height-navbar: 100px;
+
+    /* Dimensiones */
+    --ancho-contenedor: min(90vw, 1000px);
+
+}

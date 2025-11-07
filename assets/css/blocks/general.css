@@ -1,0 +1,119 @@
+
+#servicios {background-color: var(--color-light);}
+
+#nosotros {background-color: var(--color-gray);}
+
+#equipo {background-color: var(--color-light);}
+
+#contacto {background-color: var(--color-gray);}
+#footer {background-color: var(--color-gray);}
+
+
+/* BLOCKES GENERALES */
+.p-seccion{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    overflow: hidden;
+    height: auto;
+    min-height: calc(100vh - var(--height-navbar)); 
+    width: 100%;
+    scroll-margin-top: var(--height-navbar);/*Moving down seccion below navbar*/
+}
+/* ELEMENTOS */
+.p-seccion__contenido{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width:var(--ancho-contenedor); 
+    height: auto;
+}
+
+.p-seccion__titulo{
+    margin-top: min(2rem,4vw);
+    font-size: var(--font-size-heading);
+    font-weight: bold;
+    margin-bottom: min(2.5rem,6vw);
+    z-index: 50;
+}
+.p-seccion__titulo::after{
+    content: '';
+    display: block;
+    height: min(10px, 2.5vw);
+    background-color: var(--color-secondary);
+    margin: 8px auto 0;
+}
+
+/* MODIFICADORES */
+.p-seccion__contenido--no-padding{
+    padding-top: 0;
+}
+.p-seccion__titulo--left{
+    text-align: left;
+}
+.p-seccion__titulo--left::after{
+    margin: 8px 0 0 0;
+}
+.p-seccion--vh100{
+    height: 100vh;
+}
+.p-seccion--bigger{
+    height: calc(100vh + var(--height-navbar));
+}
+.p-seccion--bigger2{
+    height: calc(100vh + var(--height-navbar) + 100px);
+}
+.p-seccion--footer{
+    height: 40px;
+    min-height: 40px;
+}
+.p-seccion__margin-top{
+    margin-top: var(--height-navbar);
+}
+.p-seccion__titulo--smaller{
+    font-size: var(--font-size-subheading);
+    margin: 0;
+}
+.p-seccion__titulo--smaller::after{
+    content: '';
+    display: block;
+    width: 80px;
+    height: 8px;
+    background-color: var(--color-secondary);
+    margin: 8px auto 0;
+}
+.p-white-text{
+    color: var(--color-light);
+}
+
+/*ELEMENTOS PERSONALIZADOS*/
+
+/*ANIMACIONES*/
+.expand::after{
+    width: 0;
+    transition: width 2s ease;
+}
+.expand.visible::after{
+    width: 110px;
+}
+.contract{
+    letter-spacing: clamp(3px, 2vw, 10px);
+    transition: letter-spacing 2s ease;
+}
+.contract.visible{
+    letter-spacing: normal;
+}
+
+@media (max-width: 1199px) {
+}
+
+@media (max-width: 630px){
+
+}
+@media (max-width: 420px){
+    .expand.visible::after{
+        width: 80px;
+    }
+
+}
